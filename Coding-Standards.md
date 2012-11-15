@@ -4,6 +4,6 @@ Standard PEP 8 coding standards are used across all authors and files accept a f
 
 However, we have agreed upon: 
 
- 2 space tabs
+* 2 space tabs
 
- CamelCase instead of underscores
+* CamelCase instead of underscores
