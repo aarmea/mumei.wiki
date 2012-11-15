@@ -1,3 +1,9 @@
-Currently (11/14/2012) Mumei can only be run from source.
+Currently (11/14/2012) mumei can only be run from source.
+* Pull from ui-gl-level branch of this repository
+* Open the project with your favorite terminal
+* CD into util
+* Run makesprites.sh
+* cd into src
+* Run ./main.py
 
-To do this, Pull our repo, change into the src directory and run ./main.py 
+Learn some C!
