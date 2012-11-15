@@ -3,10 +3,14 @@ Mumei is a project for the Software Design and Documentation class offered at Re
 
 The team members are:
 
-Anthony DeRossi (Computer Science)
+* Anthony DeRossi (Computer Science) '13
 
-Albert Armea (Computer Science)
+* Albert Armea (Computer Science) '15
 
-Anisha Smith (Games Simulation Arts and Sciences, Computer Science)
+* Anisha Smith (Games Simulation Arts and Sciences, Computer Science) '13
 
-Rachel Redner (Computer Science, Cognitive Science)
+* Rachel Redner (Computer Science, Cognitive Science) '13
+
+
+Contact us!
+Questions / Comments? Email us! rachelshaeredner@gmail.com
