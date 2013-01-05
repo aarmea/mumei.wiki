@@ -1,4 +1,4 @@
-Mumei is a project that was started for the Software Design and Documentation class offered at Rensselaer Polytechnic Institute in Troy, NY. This class is the capstone in the computer science curriculum at RPI.
+Mumei is a project that was started for the [Software Design and Documentation](https://sites.google.com/site/rpisdd/) class offered at [Rensselaer Polytechnic Institute](http://rpi.edu/) in Troy, NY. This class is the capstone in the [computer science curriculum at RPI](http://www.cs.rpi.edu/).
 
 
 The team members are:
