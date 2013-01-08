@@ -3,13 +3,13 @@ Mumei is a project that was started for the [Software Design and Documentation](
 
 The team members are:
 
-* Anthony DeRossi (Computer Science) '13
+* [Anthony DeRossi](https://github.com/anthonyde) (Computer Science) '13
 
-* Albert Armea (Computer Science) '15
+* [Albert Armea](https://github.com/aarmea) (Computer Science) '15
 
-* Anisha Smith (Games Simulation Arts and Sciences, Computer Science) '13
+* [Anisha Smith](https://github.com/anishasmith) (Games Simulation Arts and Sciences, Computer Science) '13
 
-* Rachel Redner (Computer Science, Cognitive Science) '13
+* [Rachel Redner](https://github.com/rachelredner) (Computer Science, Cognitive Science) '13
 
 
 Contact us!
