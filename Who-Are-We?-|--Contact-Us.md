@@ -5,7 +5,7 @@ The team members are:
 
 * [Anthony DeRossi](https://github.com/anthonyde) (Computer Science) '13
 
-* [Albert Armea](https://github.com/aarmea) (Computer Science) '15
+* [Albert Armea](https://github.com/aarmea) (Computer Science) '14
 
 * [Anisha Smith](https://github.com/anishasmith) (Games Simulation Arts and Sciences, Computer Science) '13
 
