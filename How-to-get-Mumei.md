@@ -10,7 +10,7 @@ On other platforms, mumei can only be run from source:
 * Open the project with your favorite terminal
 * CD into util
 * Run makesprites.sh
-* cd into src
-* Run ./main.py
+* cd into repo root
+* Run src/main.py
 
 Learn some C!
